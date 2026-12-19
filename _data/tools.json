@@ -2680,5 +2680,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "StoreAtlas Returns Policy Lookup",
+    "url": "https://storeatlas.cc/returns",
+    "description": "Look up return windows and fees for 219 online brands, and calculate the last day to send an item back.",
+    "category": "Shopping Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
