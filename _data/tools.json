@@ -2283,6 +2283,14 @@
     "featured": false
   },
   {
+    "name": "StoreAtlas Landed Cost Calculator",
+    "url": "https://storeatlas.cc/landed-cost-calculator",
+    "description": "Estimate import duty, VAT and fees for cross-border orders to the US, UK, EU, Canada, Australia, Japan and Singapore.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
