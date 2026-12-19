@@ -2680,5 +2680,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "StoreAtlas Official Store Checker",
+    "url": "https://storeatlas.cc/check",
+    "description": "Paste a shop link to check whether its domain matches the brand's verified official store, or looks like a copycat site.",
+    "category": "Shopping Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
